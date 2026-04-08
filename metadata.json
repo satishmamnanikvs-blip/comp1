@@ -1,0 +1,5 @@
+{
+  "name": "MyoScan AI",
+  "description": "Advanced muscle mass detection and body composition analysis using Gemini Vision AI.",
+  "requestFramePermissions": ["camera"]
+}
